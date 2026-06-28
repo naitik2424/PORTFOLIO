@@ -40,20 +40,35 @@ export default function Projects() {
       ]
     },
     {
-      id: 'workout-tracker',
-      title: 'Premium Workout Tracker',
-      category: 'Full-stack & Client Side',
-      shortDesc: 'A sleek, premium fitness logging dashboard featuring interactive schedule configuration, streak metrics, and data persistence.',
-      icon: <Dumbbell size={24} />,
-      github: 'https://github.com/naitik2424/workout-tracker',
-      live: '#',
-      tech: ['React (v19)', 'Vite', 'Vanilla CSS', 'Lucide React', 'LocalStorage'],
+      id: 'exam-cheating-detection',
+      title: 'Smart Exam Cheating Detection System',
+      category: 'Database Management',
+      shortDesc: 'A robust SQL-based system designed to identify suspicious examination activities and analyze exam integrity.',
+      icon: <Layers size={24} />,
+      github: 'https://github.com/naitik2424/Smart-exam-cheating-detection',
+      live: null,
+      tech: ['SQL', 'MySQL', 'MariaDB', 'Database Design'],
       highlights: [
-        'Designed a responsive glassmorphic dashboard tracking daily training volume and streak levels.',
-        'Built an interactive Weekly Routine Scheduler mapping muscle focus groups and planned sets.',
-        'Created an Exercise Logger tracking completions of individual sets, weight metrics, and rep counts.',
-        'Implemented full offline persistence using LocalStorage JSON serialization with instant HMR loads.',
-        'Designed micro-animations for flame streaks and calendar state checks for a gamified feel.'
+        'Developed a SQL-based system to monitor and identify suspicious examination activities.',
+        'Designed efficient relational database schemas to handle large-scale examination data.',
+        'Optimized complex SQL queries for rapid analysis and reporting of anomalous behaviors.',
+        'Implemented robust data constraints and relationships to ensure data integrity during exams.'
+      ]
+    },
+    {
+      id: 'movie-recommendation',
+      title: 'Movie Recommendation System',
+      category: 'Machine Learning',
+      shortDesc: 'An intelligent recommendation engine that suggests movies based on user preferences and content similarities.',
+      icon: <Shield size={24} />, 
+      github: 'https://github.com/naitik2424/movie_recommendation-system',
+      live: null,
+      tech: ['Python', 'Pandas', 'Scikit-Learn', 'Machine Learning'],
+      highlights: [
+        'Built a content-based recommendation system to provide personalized movie suggestions.',
+        'Processed and cleaned extensive movie datasets using Pandas for feature extraction.',
+        'Utilized vectorization and cosine similarity metrics to determine movie relationships.',
+        'Developed an interactive interface to allow users to quickly find relevant movie recommendations.'
       ]
     }
   ];
